@@ -1,0 +1,8 @@
+django
+django-cors-headers
+requests
+python-dotenv
+structlog
+django-prometheus
+pyjwt
+uuid
